@@ -172,8 +172,6 @@ class FrontendTemplates
                     $href       = $url;
                     $href_title = Html::escapeHTML($rs->strField('post_title'));
 
-                    $ret .= '<a class="link_' . $link . '" href="' . $href . '" title="' . $href_title . '">';
-
                     $ret .= FrontendHelper::EntryImages($size, $html_tag, $link, $exif, $legend, $bubble, $from, $start, $length, $class, $alt, $img_dim, $def_size, $rs);
                 }
 
