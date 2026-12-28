@@ -10,6 +10,7 @@
  *
  * @copyright AGPL-3.0
  */
+
 declare(strict_types=1);
 
 namespace Dotclear\Plugin\relatedEntries;
@@ -167,11 +168,6 @@ class FrontendTemplates
 
                 //listImages plugin comes here
                 while ($rs->fetch()) {
-                    // Lien vers le billet d'origine
-                    $url        = $rs->getURL();
-                    $href       = $url;
-                    $href_title = Html::escapeHTML($rs->strField('post_title'));
-
                     $ret .= FrontendHelper::EntryImages($size, $html_tag, $link, $exif, $legend, $bubble, $from, $start, $length, $class, $alt, $img_dim, $def_size, $rs);
                 }
 
